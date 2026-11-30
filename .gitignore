@@ -1,0 +1,13 @@
+# Ignore virtual environment
+.venv/
+venv/
+
+# Ignore secret API keys
+.env
+**/.env
+
+# Ignore Python & ADK cache files
+__pycache__/
+*.pyc
+.adk/
+*.log
